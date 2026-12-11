@@ -1,0 +1,1 @@
+email_list = ['tania@gmail.com', 'anton@gmail.com']
