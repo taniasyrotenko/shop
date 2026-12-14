@@ -1,1 +1,6 @@
-email_list = ['tania.test@gmail.com', 'anton@gmail.com', 'katya@gmail.com']
+email_list = [
+    'tania@gmail.com',
+    'anton@gmail.com',
+    'olha@gmail.com',
+    'katya@gmail.com'
+]
